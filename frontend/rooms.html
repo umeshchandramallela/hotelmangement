@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Management</title>
+    <link rel="stylesheet" href="css/rooms.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🏨 Room Management</h1>
+
+    <div class="form-container">
+
+        <input type="text" id="roomNo" placeholder="Room Number">
+
+        <select id="roomType">
+            <option value="">Select Room Type</option>
+            <option>Single</option>
+            <option>Double</option>
+            <option>Deluxe</option>
+            <option>Suite</option>
+        </select>
+
+        <input type="number" id="price" placeholder="Price">
+
+        <select id="status">
+            <option>Available</option>
+            <option>Booked</option>
+        </select>
+
+        <button onclick="addRoom()">Add Room</button>
+
+    </div>
+
+    <br>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Search Room..."
+        onkeyup="searchRoom()">
+
+    <table id="roomTable">
+
+        <thead>
+
+            <tr>
+                <th>Room No</th>
+                <th>Room Type</th>
+                <th>Price</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="js/rooms.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Management</title>
+
+    <link rel="stylesheet" href="css/payments.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>💳 Payment Management</h1>
+
+    <div class="form-container">
+
+        <input type="text" id="paymentId" placeholder="Payment ID">
+
+        <input type="text" id="bookingId" placeholder="Booking ID">
+
+        <input type="text" id="customerName" placeholder="Customer Name">
+
+        <input type="number" id="amount" placeholder="Amount">
+
+        <select id="paymentMethod">
+            <option value="">Payment Method</option>
+            <option>Cash</option>
+            <option>UPI</option>
+            <option>Credit Card</option>
+            <option>Debit Card</option>
+            <option>Net Banking</option>
+        </select>
+
+        <select id="paymentStatus">
+            <option value="">Payment Status</option>
+            <option>Paid</option>
+            <option>Pending</option>
+        </select>
+
+        <input type="date" id="paymentDate">
+
+        <button onclick="addPayment()">Add Payment</button>
+
+    </div>
+
+    <br>
+
+    <input type="text"
+           id="search"
+           placeholder="Search Payment..."
+           onkeyup="searchPayment()">
+
+    <br><br>
+
+    <table id="paymentTable">
+
+        <thead>
+
+        <tr>
+            <th>Payment ID</th>
+            <th>Booking ID</th>
+            <th>Customer</th>
+            <th>Amount</th>
+            <th>Method</th>
+            <th>Status</th>
+            <th>Date</th>
+            <th>Action</th>
+        </tr>
+
+        </thead>
+
+        <tbody></tbody>
+
+    </table>
+
+</div>
+
+<script src="js/payments.js"></script>
+
+</body>
+</html>

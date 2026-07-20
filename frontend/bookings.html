@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Management</title>
+    <link rel="stylesheet" href="css/bookings.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📅 Booking Management</h1>
+
+    <div class="form-container">
+
+        <input type="text" id="bookingId" placeholder="Booking ID">
+
+        <input type="text" id="customerName" placeholder="Customer Name">
+
+        <input type="text" id="roomNumber" placeholder="Room Number">
+
+        <input type="date" id="checkIn">
+
+        <input type="date" id="checkOut">
+
+        <input type="number" id="guests" placeholder="Guests">
+
+        <button onclick="addBooking()">Add Booking</button>
+
+    </div>
+
+    <br>
+
+    <input type="text"
+           id="search"
+           placeholder="Search Booking..."
+           onkeyup="searchBooking()">
+
+    <br><br>
+
+    <table id="bookingTable">
+
+        <thead>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Customer</th>
+            <th>Room</th>
+            <th>Check-In</th>
+            <th>Check-Out</th>
+            <th>Guests</th>
+            <th>Action</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody></tbody>
+
+    </table>
+
+</div>
+
+<script src="js/bookings.js"></script>
+
+</body>
+</html>

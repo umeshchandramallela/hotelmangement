@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Management</title>
+    <link rel="stylesheet" href="css/customers.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>👥 Customer Management</h1>
+
+    <div class="form-container">
+
+        <input type="text" id="customerId" placeholder="Customer ID">
+
+        <input type="text" id="customerName" placeholder="Customer Name">
+
+        <input type="text" id="phone" placeholder="Phone Number">
+
+        <input type="email" id="email" placeholder="Email">
+
+        <button onclick="addCustomer()">Add Customer</button>
+
+    </div>
+
+    <br>
+
+    <input type="text"
+           id="search"
+           placeholder="Search Customer..."
+           onkeyup="searchCustomer()">
+
+    <table id="customerTable">
+
+        <thead>
+
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>Action</th>
+        </tr>
+
+        </thead>
+
+        <tbody></tbody>
+
+    </table>
+
+</div>
+
+<script src="js/customers.js"></script>
+
+</body>
+</html>

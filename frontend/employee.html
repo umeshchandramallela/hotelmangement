@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="css/employees.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>👨‍💼 Employee Management</h1>
+
+    <div class="form-container">
+
+        <input type="text" id="empId" placeholder="Employee ID">
+
+        <input type="text" id="empName" placeholder="Employee Name">
+
+        <select id="department">
+            <option value="">Select Department</option>
+            <option>Reception</option>
+            <option>Housekeeping</option>
+            <option>Restaurant</option>
+            <option>Security</option>
+            <option>Maintenance</option>
+        </select>
+
+        <input type="text" id="designation" placeholder="Designation">
+
+        <input type="number" id="salary" placeholder="Salary">
+
+        <input type="text" id="phone" placeholder="Phone Number">
+
+        <input type="email" id="email" placeholder="Email">
+
+        <button onclick="addEmployee()">Add Employee</button>
+
+    </div>
+
+    <br>
+
+    <input type="text"
+           id="search"
+           placeholder="Search Employee..."
+           onkeyup="searchEmployee()">
+
+    <br><br>
+
+    <table id="employeeTable">
+
+        <thead>
+
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Designation</th>
+            <th>Salary</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>Action</th>
+        </tr>
+
+        </thead>
+
+        <tbody></tbody>
+
+    </table>
+
+</div>
+
+<script src="js/employees.js"></script>
+
+</body>
+</html>
